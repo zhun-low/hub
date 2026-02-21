@@ -1,4 +1,9 @@
+### Maven ###
+target/
+
 ### IntelliJ IDEA ###
+.idea/
+*.iml
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
@@ -32,13 +37,9 @@ nohup.out
 app.log
 /tmp/
 
-### Documentação detalhada (manter só o README) ###
-/docs/
-/README_DETALHADO.md
-/COMO-EXECUTAR.md
-/EXEMPLOS-REQUISICOES.md
-/RELATORIO-DE-TESTES.md
+### Scripts auxiliares ###
 /verificar-projeto.sh
+/preparar-github.sh
 *.pid
 
 ### Mac OS ###
