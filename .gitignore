@@ -1,0 +1,45 @@
+### IntelliJ IDEA ###
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+.kotlin
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Logs e arquivos temporários ###
+*.log
+nohup.out
+app.log
+/tmp/
+
+### Documentação detalhada (manter só o README) ###
+/docs/
+/README_DETALHADO.md
+/COMO-EXECUTAR.md
+/EXEMPLOS-REQUISICOES.md
+/RELATORIO-DE-TESTES.md
+/verificar-projeto.sh
+*.pid
+
+### Mac OS ###
+.DS_Store
